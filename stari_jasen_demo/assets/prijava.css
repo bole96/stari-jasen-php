@@ -1,0 +1,12 @@
+.account-auth .form-card {
+    max-width: 480px;
+    margin: 0 auto;
+}
+.account-auth h1 {
+    font-family: var(--serif);
+    font-size: 32px;
+    font-weight: 500;
+    margin: 0 0 16px;
+}
+.account-auth input { font-size: 16px; }
+.account-auth button { margin-top: 8px; }

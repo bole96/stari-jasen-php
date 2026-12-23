@@ -1,0 +1,8 @@
+STARI JASEN – lokalni test nalozi
+
+admin: admin / Jasen2027-A9k4T6
+waiter: konobar / JasenKonobar2027!
+cook: kuvar / JasenKuvar2027!
+guest: gost@demo.test / JasenGost2027!
+
+http://localhost/stari_jasen_demo/nalog.php

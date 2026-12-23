@@ -1,0 +1,9 @@
+<?php $pageTitle=$pageTitle??tr('Stari Jasen | Ukus tradicije, toplina doma'); $activePage=$activePage??''; ?>
+<!doctype html><html lang="<?= siteLanguage() ?>"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="<?= e(tr('Stari Jasen — restoran tradicionalne srpske kuhinje. Ukus tradicije, toplina doma.')) ?>"><title><?=htmlspecialchars($pageTitle,ENT_QUOTES,'UTF-8')?></title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/style.css"><?php if ($activePage === 'login'): ?><link rel="stylesheet" href="assets/prijava.css"><?php endif; ?></head><body>
+<header class="site-header"><a class="brand" href="index.php"><span class="brand-mark">♧</span><span><strong><?= e(tr('STARI JASEN')) ?></strong><small><?= e(tr('SRPSKA TRPEZA')) ?></small></span></a><button class="nav-toggle" aria-label="<?= e(tr('Otvori meni')) ?>" aria-expanded="false">☰</button><nav class="main-nav"><a class="<?=$activePage==='home'?'active':''?>" href="index.php"><?= e(tr('Početna')) ?></a><a class="<?=$activePage==='menu'?'active':''?>" href="jelovnik.php"><?= e(tr('Jelovnik')) ?></a><a href="index.php#o-nama"><?= e(tr('O nama')) ?></a><a href="kontakt.php"><?= e(tr('Kontakt')) ?></a><a class="nav-cta" href="rezervacije.php"><?= e(tr('Rezerviši sto')) ?></a><?php if (!empty($_SESSION['admin_id'])): ?>
+<a href="admin/index.php"><?= e(tr('Admin panel')) ?></a>
+<?php elseif (!empty($_SESSION['guest_id'])): ?>
+<a href="porudzbine.php"><?= e(tr('Moje porudžbine')) ?></a>
+<?php else: ?>
+<a href="nalog.php"><?= e(tr('Prijava')) ?></a>
+<?php endif; ?><?= languageLinks() ?></nav></header><main>
